@@ -1,0 +1,1 @@
+{"edition":"202601","entrypoint":"index.html","min_sdk_version":"0.0.16","name":"G2 Mic Test Step0","package_id":"dev.local.g2mictest","permissions":[{"desc":"Step 0 verification: count PCM bytes from the G2 microphone array. Audio is neither stored nor transmitted.","name":"g2-microphone"}],"supported_languages":["en"],"version":"0.1.0"}
